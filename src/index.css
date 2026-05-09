@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+a {
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #0dcaf0 !important;
+}
+
+.card {
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+body {
+  transition: all 0.4s ease;
+}
+
+.dark-mode {
+  background-color: #0f172a;
+  color: white;
+}
+
+.light-mode {
+  background-color: #f8fafc;
+  color: #111827;
+}
+
+.card {
+  transition: 0.4s;
+}
+
+* {
+  transition: all 0.3s ease;
+}
